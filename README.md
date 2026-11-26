@@ -27,3 +27,5 @@ I build full-stack, data-driven products with Python, FastAPI, PostgreSQL and Re
 
 - 🧩 Practicing data structures & algorithms in Python: [khaledix3/leetcode](https://github.com/khaledix3/leetcode)
 - 🔍 Looking for a **Software Engineering / AI internship for Summer 2027**
+
+📫 **Reach me:** [LinkedIn](https://www.linkedin.com/in/khaled-rafid) · [khaledrafed14@gmail.com](mailto:khaledrafed14@gmail.com)

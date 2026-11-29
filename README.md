@@ -20,9 +20,13 @@ I build full-stack, data-driven products with Python, FastAPI, PostgreSQL and Re
 
 ### 🌍 Open source
 
-- **RightNow-AI/openfang**: [Support publisher selection for ambiguous slugs](https://github.com/RightNow-AI/openfang/pull/1303) (open)
-- **microsoft/mssql-django**: [Proposed `JSONObject()` support on SQL Server 2022+ & Azure SQL](https://github.com/microsoft/mssql-django/pull/633) (closed, not merged)
-- **microsoft/teams.py**: [Fix `ctx.send` / `ctx.reply` mutating the caller's message](https://github.com/microsoft/teams.py/pull/683) (closed, not merged)
+- **microsoft/teams.py**: [Fix `ctx.send` / `ctx.reply` mutating the caller's message](https://github.com/microsoft/teams.py/pull/688) (PR, in review)
+- **microsoft/mssql-django**: [Add `JSONObject()` support on SQL Server 2022+ & Azure SQL](https://github.com/microsoft/mssql-django/pull/634) (PR, in review)
+- **microsoft/graphrag**: [Fix LLM cache returning the previous model's responses after a model change](https://github.com/microsoft/graphrag/issues/2643) (fix with tests proposed on the issue)
+- **aws-powertools/powertools-lambda-python**: found and reported two bugs, each with a tested fix ready:
+  [Tracer/Logger crash on empty boolean env vars](https://github.com/aws-powertools/powertools-lambda-python/issues/8920) ·
+  [`validate()` raising raw JMESPath errors](https://github.com/aws-powertools/powertools-lambda-python/issues/8918)
+- **RightNow-AI/openfang**: [Support publisher selection for ambiguous slugs](https://github.com/RightNow-AI/openfang/pull/1303) (PR, in review)
 
 ### 🛠 Tech stack
 

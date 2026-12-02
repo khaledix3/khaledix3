@@ -27,9 +27,10 @@ I build full-stack, data-driven products with Python, FastAPI, PostgreSQL and Re
 - **microsoft/teams.py**: [Fix `LocalStorage` growing past its `max` size](https://github.com/microsoft/teams.py/pull/697) (PR, in review, bug I found)
 - **microsoft/mssql-django**: [Add `JSONObject()` support on SQL Server 2022+ & Azure SQL](https://github.com/microsoft/mssql-django/pull/634) (PR, in review)
 - **microsoft/graphrag**: [Fix LLM cache returning the previous model's responses after a model change](https://github.com/microsoft/graphrag/issues/2643) (fix with tests proposed on the issue)
-- **aws-powertools/powertools-lambda-python**: found and reported two bugs, each with a tested fix ready:
+- **aws-powertools/powertools-lambda-python**: found and reported three bugs, each with a tested fix ready:
   [Tracer/Logger crash on empty boolean env vars](https://github.com/aws-powertools/powertools-lambda-python/issues/8920) ·
-  [`validate()` raising raw JMESPath errors](https://github.com/aws-powertools/powertools-lambda-python/issues/8918)
+  [`validate()` raising raw JMESPath errors](https://github.com/aws-powertools/powertools-lambda-python/issues/8918) ·
+  [`event.headers` returning True for both `==` and `!=`](https://github.com/aws-powertools/powertools-lambda-python/issues/8948)
 - **RightNow-AI/openfang**: [Support publisher selection for ambiguous slugs](https://github.com/RightNow-AI/openfang/pull/1303) (PR, in review)
 
 ### 🛠 Tech stack

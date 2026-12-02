@@ -20,7 +20,7 @@ I build full-stack, data-driven products with Python, FastAPI, PostgreSQL and Re
 
 ### 🌍 Open source
 
-- **microsoft/teams.py**: [Fix `ctx.send` / `ctx.reply` mutating the caller's message](https://github.com/microsoft/teams.py/pull/688) (PR, in review)
+- **microsoft/teams.py**: [Fix `ctx.send` / `ctx.reply` mutating the caller's message](https://github.com/microsoft/teams.py/pull/688) ✅ **merged**
 - **microsoft/teams.py**: [Fix app upgrades that add or remove the bot returning 500](https://github.com/microsoft/teams.py/pull/692) (PR, in review)
 - **microsoft/teams.py**: [Make the app token fallback tenant scope-aware (Graph vs Bot Framework)](https://github.com/microsoft/teams.py/pull/695) (PR, in review)
 - **microsoft/teams.py**: [Fix HTTP client sending duplicate headers when names differ in case](https://github.com/microsoft/teams.py/pull/696) (PR, in review, bug I found)

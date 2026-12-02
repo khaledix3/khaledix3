@@ -24,6 +24,7 @@ I build full-stack, data-driven products with Python, FastAPI, PostgreSQL and Re
 - **microsoft/teams.py**: [Fix app upgrades that add or remove the bot returning 500](https://github.com/microsoft/teams.py/pull/692) (PR, in review)
 - **microsoft/teams.py**: [Make the app token fallback tenant scope-aware (Graph vs Bot Framework)](https://github.com/microsoft/teams.py/pull/695) (PR, in review)
 - **microsoft/teams.py**: [Fix HTTP client sending duplicate headers when names differ in case](https://github.com/microsoft/teams.py/pull/696) (PR, in review, bug I found)
+- **microsoft/teams.py**: [Fix `LocalStorage` growing past its `max` size](https://github.com/microsoft/teams.py/pull/697) (PR, in review, bug I found)
 - **microsoft/mssql-django**: [Add `JSONObject()` support on SQL Server 2022+ & Azure SQL](https://github.com/microsoft/mssql-django/pull/634) (PR, in review)
 - **microsoft/graphrag**: [Fix LLM cache returning the previous model's responses after a model change](https://github.com/microsoft/graphrag/issues/2643) (fix with tests proposed on the issue)
 - **aws-powertools/powertools-lambda-python**: found and reported two bugs, each with a tested fix ready:

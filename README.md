@@ -28,11 +28,13 @@ I build full-stack, data-driven products with Python, FastAPI, PostgreSQL and Re
 - **microsoft/teams.py**: [Route unrecognized Teams activities to `on_activity` instead of failing with 500](https://github.com/microsoft/teams.py/pull/703) (PR, in review, requested by a Microsoft maintainer)
 - **microsoft/mssql-django**: [Add `JSONObject()` support on SQL Server 2022+ & Azure SQL](https://github.com/microsoft/mssql-django/pull/634) (PR, in review)
 - **microsoft/graphrag**: [Fix LLM cache returning the previous model's responses after a model change](https://github.com/microsoft/graphrag/issues/2643) (fix with tests proposed on the issue)
-- **aws-powertools/powertools-lambda-python**: found and reported four bugs, each with a tested fix ready:
+- **aws-powertools/powertools-lambda-python** (AWS): found and reported five bugs.
+  [`event.headers` returning True for both `==` and `!=`](https://github.com/aws-powertools/powertools-lambda-python/issues/8948) ✅ **confirmed by AWS and fixed in v3.43.0**.
+  Fixes ready, waiting for triage:
   [Tracer/Logger crash on empty boolean env vars](https://github.com/aws-powertools/powertools-lambda-python/issues/8920) ·
   [`validate()` raising raw JMESPath errors](https://github.com/aws-powertools/powertools-lambda-python/issues/8918) ·
-  [`event.headers` returning True for both `==` and `!=`](https://github.com/aws-powertools/powertools-lambda-python/issues/8948) ·
-  [`ALBResolver` returning 422 for form bodies with multi-value headers](https://github.com/aws-powertools/powertools-lambda-python/issues/8949)
+  [`ALBResolver` returning 422 for form bodies with multi-value headers](https://github.com/aws-powertools/powertools-lambda-python/issues/8949) ·
+  [Feature Flags schema error naming `<class 'str'>` instead of the rule](https://github.com/aws-powertools/powertools-lambda-python/issues/9003)
 - **RightNow-AI/openfang**: [Support publisher selection for ambiguous slugs](https://github.com/RightNow-AI/openfang/pull/1303) (PR, in review)
 
 ### 🛠 Tech stack

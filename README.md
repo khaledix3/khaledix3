@@ -20,7 +20,7 @@ I build full-stack, data-driven products with Python, FastAPI, PostgreSQL and Re
 
 ### 🌍 Open source
 
-**Summary:** 2 PRs merged at Microsoft · 1 bug confirmed and fixed by AWS · 6 more PRs in review
+**Summary:** 2 PRs merged at Microsoft · 1 bug confirmed and fixed by AWS · 2 more approved, 4 in review
 
 #### Microsoft
 
@@ -29,9 +29,9 @@ I build full-stack, data-driven products with Python, FastAPI, PostgreSQL and Re
 | teams.py | [Fix `ctx.send` / `ctx.reply` mutating the caller's message](https://github.com/microsoft/teams.py/pull/688) | ✅ Merged |
 | teams.py | [Fix HTTP client sending duplicate headers when names differ in case](https://github.com/microsoft/teams.py/pull/696) | ✅ Merged · bug I found |
 | teams.py | [Fix app upgrades that add or remove the bot returning 500](https://github.com/microsoft/teams.py/pull/692) | 👍 Approved |
+| teams.py | [Fix `LocalStorage` growing past its `max` size](https://github.com/microsoft/teams.py/pull/697) | 👍 Approved · bug I found |
 | teams.py | [Route unrecognized Teams activities to `on_activity` instead of failing with 500](https://github.com/microsoft/teams.py/pull/703) | 🔄 In review · requested by a maintainer |
 | teams.py | [Make the app token fallback tenant scope-aware (Graph vs Bot Framework)](https://github.com/microsoft/teams.py/pull/695) | 🔄 In review |
-| teams.py | [Fix `LocalStorage` growing past its `max` size](https://github.com/microsoft/teams.py/pull/697) | 🔄 In review · bug I found |
 | mssql-django | [Add `JSONObject()` support on SQL Server 2022+ & Azure SQL](https://github.com/microsoft/mssql-django/pull/634) | 🔄 In review |
 | graphrag | [Fix LLM cache returning the previous model's responses after a model change](https://github.com/microsoft/graphrag/issues/2643) | 💬 Fix proposed |
 

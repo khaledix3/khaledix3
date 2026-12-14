@@ -20,22 +20,36 @@ I build full-stack, data-driven products with Python, FastAPI, PostgreSQL and Re
 
 ### 🌍 Open source
 
-- **microsoft/teams.py**: [Fix `ctx.send` / `ctx.reply` mutating the caller's message](https://github.com/microsoft/teams.py/pull/688) ✅ **merged**
-- **microsoft/teams.py**: [Fix app upgrades that add or remove the bot returning 500](https://github.com/microsoft/teams.py/pull/692) (approved by Microsoft)
-- **microsoft/teams.py**: [Make the app token fallback tenant scope-aware (Graph vs Bot Framework)](https://github.com/microsoft/teams.py/pull/695) (PR, in review)
-- **microsoft/teams.py**: [Fix HTTP client sending duplicate headers when names differ in case](https://github.com/microsoft/teams.py/pull/696) ✅ **merged** (bug I found)
-- **microsoft/teams.py**: [Fix `LocalStorage` growing past its `max` size](https://github.com/microsoft/teams.py/pull/697) (PR, in review, bug I found)
-- **microsoft/teams.py**: [Route unrecognized Teams activities to `on_activity` instead of failing with 500](https://github.com/microsoft/teams.py/pull/703) (PR, in review, requested by a Microsoft maintainer)
-- **microsoft/mssql-django**: [Add `JSONObject()` support on SQL Server 2022+ & Azure SQL](https://github.com/microsoft/mssql-django/pull/634) (PR, in review)
-- **microsoft/graphrag**: [Fix LLM cache returning the previous model's responses after a model change](https://github.com/microsoft/graphrag/issues/2643) (fix with tests proposed on the issue)
-- **aws-powertools/powertools-lambda-python** (AWS): found and reported five bugs.
-  [`event.headers` returning True for both `==` and `!=`](https://github.com/aws-powertools/powertools-lambda-python/issues/8948) ✅ **confirmed by AWS and fixed in v3.43.0**.
-  Fixes ready, waiting for triage:
-  [Tracer/Logger crash on empty boolean env vars](https://github.com/aws-powertools/powertools-lambda-python/issues/8920) ·
-  [`validate()` raising raw JMESPath errors](https://github.com/aws-powertools/powertools-lambda-python/issues/8918) ·
-  [`ALBResolver` returning 422 for form bodies with multi-value headers](https://github.com/aws-powertools/powertools-lambda-python/issues/8949) ·
-  [Feature Flags schema error naming `<class 'str'>` instead of the rule](https://github.com/aws-powertools/powertools-lambda-python/issues/9003)
-- **RightNow-AI/openfang**: [Support publisher selection for ambiguous slugs](https://github.com/RightNow-AI/openfang/pull/1303) (PR, in review)
+**Summary:** 2 PRs merged at Microsoft · 1 bug confirmed and fixed by AWS · 6 more PRs in review
+
+#### Microsoft
+
+| Repo | Contribution | Status |
+|---|---|---|
+| teams.py | [Fix `ctx.send` / `ctx.reply` mutating the caller's message](https://github.com/microsoft/teams.py/pull/688) | ✅ Merged |
+| teams.py | [Fix HTTP client sending duplicate headers when names differ in case](https://github.com/microsoft/teams.py/pull/696) | ✅ Merged · bug I found |
+| teams.py | [Fix app upgrades that add or remove the bot returning 500](https://github.com/microsoft/teams.py/pull/692) | 👍 Approved |
+| teams.py | [Route unrecognized Teams activities to `on_activity` instead of failing with 500](https://github.com/microsoft/teams.py/pull/703) | 🔄 In review · requested by a maintainer |
+| teams.py | [Make the app token fallback tenant scope-aware (Graph vs Bot Framework)](https://github.com/microsoft/teams.py/pull/695) | 🔄 In review |
+| teams.py | [Fix `LocalStorage` growing past its `max` size](https://github.com/microsoft/teams.py/pull/697) | 🔄 In review · bug I found |
+| mssql-django | [Add `JSONObject()` support on SQL Server 2022+ & Azure SQL](https://github.com/microsoft/mssql-django/pull/634) | 🔄 In review |
+| graphrag | [Fix LLM cache returning the previous model's responses after a model change](https://github.com/microsoft/graphrag/issues/2643) | 💬 Fix proposed |
+
+#### AWS (Powertools for AWS Lambda, Python)
+
+| Bug I found | Status |
+|---|---|
+| [`event.headers` returning True for both `==` and `!=`](https://github.com/aws-powertools/powertools-lambda-python/issues/8948) | ✅ Confirmed by AWS · fixed in v3.43.0 |
+| [Tracer/Logger crash on empty boolean env vars](https://github.com/aws-powertools/powertools-lambda-python/issues/8920) | 🛠 Fix ready · awaiting triage |
+| [`validate()` raising raw JMESPath errors](https://github.com/aws-powertools/powertools-lambda-python/issues/8918) | 🛠 Fix ready · awaiting triage |
+| [`ALBResolver` returning 422 for form bodies with multi-value headers](https://github.com/aws-powertools/powertools-lambda-python/issues/8949) | 🛠 Fix ready · awaiting triage |
+| [Feature Flags schema error naming `<class 'str'>` instead of the rule](https://github.com/aws-powertools/powertools-lambda-python/issues/9003) | 🛠 Fix ready · awaiting triage |
+
+#### Other
+
+| Repo | Contribution | Status |
+|---|---|---|
+| RightNow-AI/openfang | [Support publisher selection for ambiguous slugs](https://github.com/RightNow-AI/openfang/pull/1303) | 🔄 In review |
 
 ### 🛠 Tech stack
 

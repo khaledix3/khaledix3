@@ -20,7 +20,7 @@ I build full-stack, data-driven products with Python, FastAPI, PostgreSQL and Re
 
 ### 🌍 Open source
 
-**Summary:** 2 PRs merged at Microsoft · 1 bug confirmed and fixed by AWS · 2 more approved, 4 in review
+**Summary:** 2 PRs merged at Microsoft · 1 bug confirmed by AWS (fix scheduled for v3.43.0) · 2 more approved, 4 in review
 
 #### Microsoft
 
@@ -39,7 +39,7 @@ I build full-stack, data-driven products with Python, FastAPI, PostgreSQL and Re
 
 | Bug I found | Status |
 |---|---|
-| [`event.headers` returning True for both `==` and `!=`](https://github.com/aws-powertools/powertools-lambda-python/issues/8948) | ✅ Confirmed by AWS · fixed in v3.43.0 |
+| [`event.headers` returning True for both `==` and `!=`](https://github.com/aws-powertools/powertools-lambda-python/issues/8948) | ✅ Confirmed by AWS · fix scheduled for v3.43.0 |
 | [Tracer/Logger crash on empty boolean env vars](https://github.com/aws-powertools/powertools-lambda-python/issues/8920) | 🛠 Fix ready · awaiting triage |
 | [`validate()` raising raw JMESPath errors](https://github.com/aws-powertools/powertools-lambda-python/issues/8918) | 🛠 Fix ready · awaiting triage |
 | [`ALBResolver` returning 422 for form bodies with multi-value headers](https://github.com/aws-powertools/powertools-lambda-python/issues/8949) | 🛠 Fix ready · awaiting triage |

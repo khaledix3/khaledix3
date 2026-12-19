@@ -49,7 +49,7 @@ I build full-stack, data-driven products with Python, FastAPI, PostgreSQL and Re
 
 | Repo | Contribution | Status |
 |---|---|---|
-| RightNow-AI/openfang | [Support publisher selection for ambiguous slugs](https://github.com/RightNow-AI/openfang/pull/1303) | 🔄 In review |
+| RightNow-AI/openfang | [Support publisher selection for ambiguous slugs](https://github.com/RightNow-AI/openfang/pull/1303) | 📦 Not reviewed · project archived by maintainers |
 
 ### 🛠 Tech stack
 

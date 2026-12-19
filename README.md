@@ -57,7 +57,7 @@ I build full-stack, data-driven products with Python, FastAPI, PostgreSQL and Re
 **Backend:** FastAPI, SQLAlchemy, Alembic, PostgreSQL, REST APIs  
 **Frontend:** React  
 **ML / Data:** NumPy, pandas, scikit-learn  
-**Tools:** Git, GitHub Actions, Vercel, pytest
+**Tools:** Git, Vercel, pytest
 
 ### 🧠 Currently
 

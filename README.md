@@ -57,10 +57,14 @@ I build full-stack, data-driven products with Python, FastAPI, PostgreSQL and Re
 **Backend:** FastAPI, SQLAlchemy, Alembic, PostgreSQL, REST APIs  
 **Frontend:** React  
 **ML / Data:** NumPy, pandas, scikit-learn  
-**Tools:** Git, Vercel, pytest
+**Tools:** Git, GitHub Actions, Vercel, pytest
 
 ### 🧠 Currently
 
 - 📚 Going deeper into ML systems and LLM applications (RAG, evaluation)
+- 🔐 Doing security reviews of open-source code and reporting issues to maintainers through responsible disclosure
+- 🗣 Exploring Arabic speech & dialect understanding for conversational AI
+
+🌐 **Languages:** Arabic (native) · English
 
 📫 **Reach me:** [LinkedIn](https://www.linkedin.com/in/khaled-rafid) · [khaledrafed14@gmail.com](mailto:khaledrafed14@gmail.com)

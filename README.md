@@ -45,12 +45,6 @@ I build full-stack, data-driven products with Python, FastAPI, PostgreSQL and Re
 | [`ALBResolver` returning 422 for form bodies with multi-value headers](https://github.com/aws-powertools/powertools-lambda-python/issues/8949) | 🛠 Fix ready · awaiting triage |
 | [Feature Flags schema error naming `<class 'str'>` instead of the rule](https://github.com/aws-powertools/powertools-lambda-python/issues/9003) | 🛠 Fix ready · awaiting triage |
 
-#### Other
-
-| Repo | Contribution | Status |
-|---|---|---|
-| RightNow-AI/openfang | [Support publisher selection for ambiguous slugs](https://github.com/RightNow-AI/openfang/pull/1303) | 📦 Not reviewed · project archived by maintainers |
-
 ### 🛠 Tech stack
 
 **Languages:** Python, JavaScript/TypeScript, SQL  

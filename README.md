@@ -20,7 +20,7 @@ I build full-stack, data-driven products with Python, FastAPI, PostgreSQL and Re
 
 ### 🌍 Open source
 
-**Summary:** 2 PRs merged at Microsoft · 5 bugs confirmed by AWS (4 fixed and released) · 2 more PRs approved, 3 in review
+**Summary:** 2 PRs merged at Microsoft · 5 bugs confirmed by AWS (4 fixed and released) · 2 more PRs approved, 4 in review
 
 #### Microsoft
 
@@ -41,7 +41,7 @@ I build full-stack, data-driven products with Python, FastAPI, PostgreSQL and Re
 |---|---|
 | [`event.headers` returning True for both `==` and `!=`](https://github.com/aws-powertools/powertools-lambda-python/issues/8948) | ✅ Confirmed by AWS · released in v3.42.1 |
 | [Tracer/Logger crash on empty boolean env vars](https://github.com/aws-powertools/powertools-lambda-python/issues/8920) | ✅ Confirmed by AWS · released in v3.42.1 |
-| [`validate()` raising raw JMESPath errors](https://github.com/aws-powertools/powertools-lambda-python/issues/8918) | ✅ Confirmed by AWS · fix not merged yet |
+| [`validate()` raising raw JMESPath errors](https://github.com/aws-powertools/powertools-lambda-python/issues/8918) | ✅ Confirmed by AWS · 🔄 [my fix](https://github.com/aws-powertools/powertools-lambda-python/pull/9098) in review |
 | [`ALBResolver` returning 422 for form bodies with multi-value headers](https://github.com/aws-powertools/powertools-lambda-python/issues/8949) | ✅ Confirmed by AWS · released in v3.42.2 |
 | [Feature Flags schema error naming `<class 'str'>` instead of the rule](https://github.com/aws-powertools/powertools-lambda-python/issues/9003) | ✅ Confirmed by AWS · released in v3.42.2 |
 
